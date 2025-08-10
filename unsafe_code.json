@@ -1,0 +1,524 @@
+{
+    "eval(": [
+        {
+            "https://github.com/aitorzip/PyTorch-SRGAN/blob/5377e3cb63b72db299f610ef21cfb9f1ed2bff5b/test": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "test",
+                        "unsafe code type": "Вкоде используется eval(",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/aitorzip/PyTorch-SRGAN/blob/5377e3cb63b72db299f610ef21cfb9f1ed2bff5b/test": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "test",
+                        "unsafe code type": "Вкоде используется eval(",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/liucongg/GPT2-NewsTitle/blob/1e04fc50429ac767aa81b62865d41c506191a478/train.py": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "train.py",
+                        "unsafe code type": "Вкоде используется eval(",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/junhyukoh/value-prediction-network/blob/e76bd997a6e2d93012dfa0cdfc4d20ee9c91257b/q.py": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "q.py",
+                        "unsafe code type": "Вкоде используется eval(",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/junhyukoh/value-prediction-network/blob/e76bd997a6e2d93012dfa0cdfc4d20ee9c91257b/q.py": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "q.py",
+                        "unsafe code type": "Вкоде используется eval(",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/goldhuang/SRGAN-PyTorch/blob/87bad6e789454090fb2f20c32c476130f9c70aa6/sr.py": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "sr.py",
+                        "unsafe code type": "Вкоде используется eval(",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/F4HTB/Universal_HamRadio_Remote_HTML5/blob/55ea7dc19326917bcadf0c8e0054f4b3a9a12057/UHRR": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "UHRR",
+                        "unsafe code type": "Вкоде используется eval(",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/zalandoresearch/pytorch-dilated-rnn/blob/0a33ccee0a059dcec02fb901daab201e30b77bcf/lm.py": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "lm.py",
+                        "unsafe code type": "Вкоде используется eval(",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/znxlwm/pytorch-MNIST-CelebA-cGAN-cDCGAN/blob/bc8be7888af1ea98f82af15b4e913cf6aed938e1/pytorch_MNIST_cGAN.py": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "pytorch_MNIST_cGAN.py",
+                        "unsafe code type": "Вкоде используется eval(",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/ryuichiueda/opy/blob/fa5c01d3efb8eaa4001c3ea671eac6373d38073e/opy": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "opy",
+                        "unsafe code type": "Вкоде используется eval(",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/ryuichiueda/opy/blob/fa5c01d3efb8eaa4001c3ea671eac6373d38073e/opy": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "opy",
+                        "unsafe code type": "Вкоде используется eval(",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/ryuichiueda/opy/blob/fa5c01d3efb8eaa4001c3ea671eac6373d38073e/opy": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "opy",
+                        "unsafe code type": "Вкоде используется eval(",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/ryuichiueda/opy/blob/fa5c01d3efb8eaa4001c3ea671eac6373d38073e/opy": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "opy",
+                        "unsafe code type": "Вкоде используется eval(",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/mit-han-lab/neurips-micronet/blob/a85bd0ed719b5d6f45642d71f5b83a8eed916025/u.py": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "u.py",
+                        "unsafe code type": "Вкоде используется eval(",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/mit-han-lab/neurips-micronet/blob/a85bd0ed719b5d6f45642d71f5b83a8eed916025/u.py": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "u.py",
+                        "unsafe code type": "Вкоде используется eval(",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/mit-han-lab/neurips-micronet/blob/a85bd0ed719b5d6f45642d71f5b83a8eed916025/u.py": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "u.py",
+                        "unsafe code type": "Вкоде используется eval(",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/mit-han-lab/neurips-micronet/blob/a85bd0ed719b5d6f45642d71f5b83a8eed916025/u.py": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "u.py",
+                        "unsafe code type": "Вкоде используется eval(",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/Okrio/tinyrecurrentunet/blob/07a8205888ade182c3e4a275185d3fdca5418233/rt.py": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "rt.py",
+                        "unsafe code type": "Вкоде используется eval(",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        }
+    ],
+    "pickle.load": [
+        {
+            "https://github.com/schollz/find/blob/b69e6fd2419e559ee29a79b1a0656b14b10b3e68/rf.py": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "rf.py",
+                        "unsafe code type": "Вкоде используется pickle.load",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/guanchao/mini_blockchain/blob/92ebc240e933d944ac06f3fcd06f15c82de06d9f/db.py": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "db.py",
+                        "unsafe code type": "Вкоде используется pickle.load",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/guanchao/mini_blockchain/blob/92ebc240e933d944ac06f3fcd06f15c82de06d9f/db.py": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "db.py",
+                        "unsafe code type": "Вкоде используется pickle.load",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/handyman5/acd_fuse/blob/d28d2e5328ddce30e27af2d116191fd5e68d2bc9/acd": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "acd",
+                        "unsafe code type": "Вкоде используется pickle.load",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/jweyn/MOS-X/blob/83b3dd5ac2e610b6a2934408d07f573789a3f233/build": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "build",
+                        "unsafe code type": "Вкоде используется pickle.load",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/mazefeng/ml/blob/d2fb2f22db5c5a0526ab8fe7283a6aed5defb02a/mf.py": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "mf.py",
+                        "unsafe code type": "Вкоде используется pickle.load",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/uvasrg/EvadeML/blob/f268242cf8a90b30e125aec796f5900156b6f9f9/gp.py": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "gp.py",
+                        "unsafe code type": "Вкоде используется pickle.load",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/BeamCtrl/Airiana/blob/68086945d62be97879dbac3891d24813dac6a1e5/coef": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "coef",
+                        "unsafe code type": "Вкоде используется pickle.load",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/BeamCtrl/Airiana/blob/68086945d62be97879dbac3891d24813dac6a1e5/coef": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "coef",
+                        "unsafe code type": "Вкоде используется pickle.load",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/mfisk/filemap/blob/0aa955b4ac4a6e082d16f0112a99ccecf582f2ca/fm": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "fm",
+                        "unsafe code type": "Вкоде используется pickle.load",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/mfisk/filemap/blob/0aa955b4ac4a6e082d16f0112a99ccecf582f2ca/fm": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "fm",
+                        "unsafe code type": "Вкоде используется pickle.load",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/mfisk/filemap/blob/0aa955b4ac4a6e082d16f0112a99ccecf582f2ca/fm": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "fm",
+                        "unsafe code type": "Вкоде используется pickle.load",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/mfisk/filemap/blob/0aa955b4ac4a6e082d16f0112a99ccecf582f2ca/fm": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "fm",
+                        "unsafe code type": "Вкоде используется pickle.load",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/mfisk/filemap/blob/0aa955b4ac4a6e082d16f0112a99ccecf582f2ca/fm": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "fm",
+                        "unsafe code type": "Вкоде используется pickle.load",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/mfisk/filemap/blob/0aa955b4ac4a6e082d16f0112a99ccecf582f2ca/fm": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "fm",
+                        "unsafe code type": "Вкоде используется pickle.load",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/lelechen63/3d_gan/blob/a3f5dcca646d608f7cc464ea85dd641d89fd8d6c/gg.py": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "gg.py",
+                        "unsafe code type": "Вкоде используется pickle.load",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/sachinbiradar9/Question-Answer-Selection/blob/6221d102fa2760a07cfb81a59585019c6d986344/qa.py": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "qa.py",
+                        "unsafe code type": "Вкоде используется pickle.load",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        }
+    ],
+    "SQL injection": [
+        {
+            "https://github.com/AutoSecTools/WebExploitationTool/blob/85bcf0ee85eaea54db6abcfe0c1dd9727d9058c8/st.py": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "st.py",
+                        "unsafe code type": "Вкоде используется SQL injection",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/AutoSecTools/WebExploitationTool/blob/85bcf0ee85eaea54db6abcfe0c1dd9727d9058c8/st.py": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "st.py",
+                        "unsafe code type": "Вкоде используется SQL injection",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/AutoSecTools/WebExploitationTool/blob/85bcf0ee85eaea54db6abcfe0c1dd9727d9058c8/st.py": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "st.py",
+                        "unsafe code type": "Вкоде используется SQL injection",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/filipherle/SQL-XSS/blob/d35dc8369ffc25eb545f130001102cffa553a91b/sql.py": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "sql.py",
+                        "unsafe code type": "Вкоде используется SQL injection",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/filipherle/SQL-XSS/blob/d35dc8369ffc25eb545f130001102cffa553a91b/sql.py": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "sql.py",
+                        "unsafe code type": "Вкоде используется SQL injection",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/XiaomingX/data-cve-poc/blob/09e558e53e5d76fc9dc5429ef67ca9ab02ccbfb5/2025/CVE-2025-22352/poc.py": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "poc.py",
+                        "unsafe code type": "Вкоде используется SQL injection",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/XiaomingX/data-cve-poc/blob/09e558e53e5d76fc9dc5429ef67ca9ab02ccbfb5/2025/CVE-2025-22352/poc.py": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "poc.py",
+                        "unsafe code type": "Вкоде используется SQL injection",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        },
+        {
+            "https://github.com/RaidingForPants/hd2-audio-modder/blob/c37c6a4e47d69136085256abf26d55e149625bad/db.py": {
+                "words": "python",
+                "unsafe_modules": [
+                    {
+                        "name": "db.py",
+                        "unsafe code type": "Вкоде используется SQL injection",
+                        "status": "Потенциально опасен"
+                    }
+                ]
+            }
+        }
+    ]
+}
